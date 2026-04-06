@@ -1,0 +1,270 @@
+#include <Arduino.h>
+#include <Wire.h>
+#include <Adafruit_GFX.h>
+#include <Adafruit_SSD1306.h>
+#include <DHT.h>
+#include <WiFi.h>
+#include <PubSubClient.h>
+#include <WiFiClientSecure.h>
+#include <HTTPClient.h>
+
+
+#define SCREEN_WIDTH 128
+#define SCREEN_HEIGHT 64
+#define OLED_RESET -1
+#define RED 25
+#define RELAY_PIN 4
+#define DHTPIN 23
+#define DHTTYPE DHT11
+
+Adafruit_SSD1306 display(SCREEN_WIDTH, SCREEN_HEIGHT, &Wire, OLED_RESET);
+
+// DHT11
+
+WiFiClient wificlient;
+PubSubClient MqttClient(wificlient);
+
+const char *ssid = "To Thanh Hai";
+const char *password = "123456789@";
+
+const char *server_mqtt = "192.168.1.31";
+const int port_mqtt = 1883;
+
+const char *mqtt_id = "esp32";
+
+const char *topic_fan_on = "to-esp32/fan/on";
+const char *topic_fan_off = "to-esp32/fan/off";
+const char *topic_led_on = "to-esp32/led/on";
+const char *topic_led_off = "to-esp32/led/off";
+
+const char *topic_temp = "from-esp32/temp";
+const char *topic_humi = "from-esp32/humi";
+
+const char *topic_subscribe = "to-esp32";
+const char *topic_publish = "from-esp32";
+
+
+const char *BOT_TOKEN = "8259989700:AAFquhJblRa4x1QfKYi8D46sQgIqcojPlEw";
+const char *CHAT_ID = "-1003731679070";
+
+DHT dht(DHTPIN, DHTTYPE);
+
+const uint32_t READ_INTERVAL_MS = 2000;
+const float TEMP_LIMIT = 30.0f;
+const float HUM_LIMIT = 90.0f;
+
+//khởi tạo các biến để lưu kết quả giá trị nhiệt độ, độ ẩm và thời gian thực
+float lastTemp = NAN;
+float lastHum = NAN;
+uint32_t lastReadMs = 0;
+
+//khởi tạo các biến để kích hoạt led hoặc relay
+bool relayOn = true;
+bool redOn = false;
+
+//khởi tạo các giá trị để setup đèn nháy
+uint32_t lastBlinkMs = 0;
+const uint32_t BLINK_INTERVAL = 500; // Tốc độ nháy (500ms)
+bool blinkState = false;
+
+bool alertSent = false;
+uint32_t lastTelegramMs = 0;
+const uint32_t TELEGRAM_COOLDOWN_MS = 60000;
+
+void setOutputs(bool relay, bool r) {
+  if (relay != relayOn) { 
+    relayOn = relay; digitalWrite(RELAY_PIN, relay ? HIGH : LOW); 
+  }
+  if (r != redOn) { 
+    redOn = r; digitalWrite(RED, r ? HIGH : LOW); 
+  }
+}
+
+void callBack(char *topic, byte *payload, unsigned int length){
+  Serial.print("Received from: ");
+  Serial.println(topic);
+  Serial.print("Message: ");
+  for(size_t i = 0; i < length; i++){
+    Serial.print((char)payload[i]);
+  }
+
+  Serial.println();
+  Serial.println("--------------------------------------------");
+
+}
+
+void reconnect() {
+  while (!MqttClient.connected()) {
+
+    Serial.println("Dang ket noi MQTT... ");
+    if (MqttClient.connect(mqtt_id)) {
+      Serial.println("Da ket noi MQTT");
+      MqttClient.subscribe(topic_subscribe);
+      MqttClient.publish(topic_publish, "Hello Server");
+    } else {
+      Serial.print("That bai, state = ");
+      Serial.println(MqttClient.state());
+      delay(2000);
+    }
+  }
+}
+
+
+void sendTelegramMessage(String message) {
+  if (WiFi.status() != WL_CONNECTED) {
+    Serial.println("WiFi khong ket noi, bo qua gui Telegram");
+    return;
+  }
+
+  WiFiClientSecure client;
+  client.setInsecure();  // demo project
+
+  HTTPClient https;
+
+  String url = "https://api.telegram.org/bot";
+  url += BOT_TOKEN;
+  url += "/sendMessage?chat_id=";
+  url += CHAT_ID;
+  url += "&text=";
+  url += message;
+
+  url.replace(" ", "%20");
+  url.replace("\n", "%0A");
+
+  Serial.println("Dang gui canh bao Telegram...");
+  if (https.begin(client, url)) {
+    int httpCode = https.GET();
+
+    Serial.print("Telegram HTTP code: ");
+    Serial.println(httpCode);
+
+    if (httpCode > 0) {
+      String response = https.getString();
+      Serial.println(response);
+    } else {
+      Serial.println("Gui Telegram that bai");
+    }
+
+    https.end();
+  } else {
+    Serial.println("Khong mo duoc ket noi HTTPS toi Telegram");
+  }
+}
+
+
+void setup() {
+  Serial.begin(115200);
+
+  delay(1000);
+
+  pinMode(RED, OUTPUT);
+  pinMode(RELAY_PIN, OUTPUT);
+
+  digitalWrite(RELAY_PIN, HIGH);
+
+  WiFi.mode(WIFI_STA);
+  WiFi.begin(ssid, password);
+
+  Serial.println("Dang ket noi WiFi...");
+
+  while(WiFi.status() != WL_CONNECTED) {
+    delay(500);
+    Serial.print(".");
+  }
+  Serial.println("\nDa ket noi WiFi thanh cong!");
+  Serial.print("IP Address: ");
+  Serial.println(WiFi.localIP());
+  
+  // Khởi tạo OLED
+  
+  delay(1000);
+
+  MqttClient.setServer(server_mqtt, port_mqtt);
+  MqttClient.setCallback(callBack);
+
+  reconnect();
+
+  if(!display.begin(SSD1306_SWITCHCAPVCC, 0x3C)) {
+    Serial.println("OLED not found");
+    while(true);
+  }
+
+  display.clearDisplay();
+
+  // Khởi tạo DHT
+  dht.begin();
+}
+
+void loop() {
+  
+  if(!MqttClient.connected()){
+    reconnect();
+  }
+  MqttClient.loop();  
+
+  uint32_t now = millis();
+
+  // 1. Logic nhấp nháy (chạy liên tục không phụ thuộc READ_INTERVAL_MS)
+  if (now - lastBlinkMs >= BLINK_INTERVAL) {
+    lastBlinkMs = now;
+    blinkState = !blinkState; // Đảo trạng thái true <-> false
+  }
+
+
+  // 2. Logic đọc cảm biến và điều khiển (2 giây một lần)
+  if (now - lastReadMs >= READ_INTERVAL_MS) {
+    lastReadMs = now;
+
+    float humidity = dht.readHumidity();
+    float temperature = dht.readTemperature();
+
+    if (!isnan(humidity) && !isnan(temperature)) {
+      lastHum = humidity;
+      lastTemp = temperature;
+
+      bool alarm = (temperature > TEMP_LIMIT) || (humidity > HUM_LIMIT);
+      if (alarm) {
+        setOutputs(false, blinkState);
+
+        if ((!alertSent) || (now - lastTelegramMs >= TELEGRAM_COOLDOWN_MS)) {
+          String msg = "CANH BAO ESP32%0A";
+          msg += "Nhiet do: " + String(lastTemp, 1) + " C%0A";
+          msg += "Do am: " + String(lastHum, 1) + " %%0A";
+          msg += (relayOn) ? "Fan: OFF%0A" : "Fan: ON%0A";
+          msg += "LED: ON";
+
+          sendTelegramMessage(msg);
+          alertSent = true;
+          lastTelegramMs = now;
+        }
+      } else {
+        setOutputs(true, false);
+        if(alertSent){
+          alertSent = false;
+        }
+      }
+
+      display.clearDisplay();
+      display.setTextSize(2);
+      display.setTextColor(WHITE);
+
+      display.setCursor(0,0);
+      display.print("T:");
+      display.print(lastTemp);
+      display.print("C");
+
+      display.setCursor(0,30);
+      display.print("H:");
+      display.print(lastHum);
+      display.print("%");
+
+      display.display();
+    }
+  }
+  // 3. Quan trọng: Cập nhật LED đỏ liên tục khi có Alarm
+  // Vì hàm loop chạy rất nhanh, ta cần gọi lại setOutputs để cập nhật trạng thái nháy
+  bool alarm = (lastTemp > TEMP_LIMIT) || (lastHum > HUM_LIMIT);
+  if (alarm) {
+    setOutputs(false, blinkState);
+  }
+}

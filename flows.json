@@ -1,0 +1,4708 @@
+[
+    {
+        "id": "fa72d0348083661b",
+        "type": "tab",
+        "label": "Router_R9-192.168.80.123",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "3ee55432c9e0d74a",
+        "type": "tab",
+        "label": "CORE1_192.168.12.2",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "d80ebf4da97ce8a6",
+        "type": "tab",
+        "label": "CORE2-192.168.13.2",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "d8949f34b55b21ca",
+        "type": "tab",
+        "label": "Server_Management",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "06caaff6108ce5c3",
+        "type": "tab",
+        "label": "environment_dashboard",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "8ccaa624f25ab605",
+        "type": "tab",
+        "label": "Form login",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "341d2395f4d0f4e0",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "192.168.1.31",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "1e9a3405b0a61738",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1bbfff",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0094ce",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "8ff4928f3ec236aa",
+        "type": "ui_tab",
+        "name": "Giám sát môi trường phòng máy",
+        "icon": "dashboard",
+        "order": 2,
+        "disabled": false,
+        "hidden": true
+    },
+    {
+        "id": "a56f8967af78bfb3",
+        "type": "ui_group",
+        "name": "SENSOR",
+        "tab": "8ff4928f3ec236aa",
+        "order": 3,
+        "disp": true,
+        "width": 24,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "734b5b45ad3ff782",
+        "type": "ui_group",
+        "name": "CONTROL",
+        "tab": "8ff4928f3ec236aa",
+        "order": 2,
+        "disp": true,
+        "width": 16,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "117a41196a6fd9fd",
+        "type": "ui-base",
+        "name": "My Dashboard",
+        "path": "/dashboard",
+        "appIcon": "",
+        "includeClientData": true,
+        "acceptsClientConfig": [
+            "ui-notification",
+            "ui-control"
+        ],
+        "showPathInSidebar": false,
+        "headerContent": "page",
+        "navigationStyle": "default",
+        "titleBarStyle": "default",
+        "showReconnectNotification": true,
+        "notificationDisplayTime": 1,
+        "showDisconnectNotification": true,
+        "allowInstall": false
+    },
+    {
+        "id": "a965da50187a0a81",
+        "type": "ui-theme",
+        "name": "Default Theme",
+        "colors": {
+            "surface": "#ffffff",
+            "primary": "#0094CE",
+            "bgPage": "#eeeeee",
+            "groupBg": "#ffffff",
+            "groupOutline": "#cccccc"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "fea7ed16e79e9361",
+        "type": "ui_group",
+        "name": "STATE",
+        "tab": "8ff4928f3ec236aa",
+        "order": 1,
+        "disp": true,
+        "width": 8,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "496e7aea4b3b4741",
+        "type": "tls-config",
+        "name": "prtg-tls",
+        "cert": "",
+        "key": "",
+        "ca": "",
+        "certname": "",
+        "keyname": "",
+        "caname": "",
+        "servername": "",
+        "verifyservercert": false,
+        "alpnprotocol": ""
+    },
+    {
+        "id": "255d70ae048faa16",
+        "type": "ui_tab",
+        "name": "CORE2_192.168.13.2",
+        "icon": "dashboard",
+        "order": 5,
+        "disabled": false,
+        "hidden": true
+    },
+    {
+        "id": "8440f513942d7d3a",
+        "type": "ui_group",
+        "name": "CORE2-192.168.13.2",
+        "tab": "255d70ae048faa16",
+        "order": 2,
+        "disp": true,
+        "width": 22,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "dc24a3b87b29f9aa",
+        "type": "ui_tab",
+        "name": "Form login",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "55d0513ac264b7b0",
+        "type": "ui_group",
+        "name": "Đăng nhập để truy cập hệ thống giám sát",
+        "tab": "dc24a3b87b29f9aa",
+        "order": 1,
+        "disp": true,
+        "width": "10",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "adc98fe7ffa7d5fb",
+        "type": "ui_tab",
+        "name": "Router_R9-192.168.80.123",
+        "icon": "dashboard",
+        "order": 3,
+        "disabled": false,
+        "hidden": true
+    },
+    {
+        "id": "a05d8d5fbd3f15ed",
+        "type": "ui_tab",
+        "name": "CORE1_192.168.12.2",
+        "icon": "dashboard",
+        "order": 4,
+        "disabled": false,
+        "hidden": true
+    },
+    {
+        "id": "8280c1aab1567000",
+        "type": "ui_group",
+        "name": "Router_R9-192.168.80.123",
+        "tab": "adc98fe7ffa7d5fb",
+        "order": 3,
+        "disp": true,
+        "width": 22,
+        "collapse": false,
+        "className": "background-color: rgb(245, 233, 218);"
+    },
+    {
+        "id": "4d1cbcc3b453b7cc",
+        "type": "ui_group",
+        "name": "CORE1-192.168.12.2 ",
+        "tab": "a05d8d5fbd3f15ed",
+        "order": 1,
+        "disp": true,
+        "width": 22,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "dac4f52147af6760",
+        "type": "ui_tab",
+        "name": "Server_Management",
+        "icon": "dashboard",
+        "order": 6,
+        "disabled": false,
+        "hidden": true
+    },
+    {
+        "id": "2873879628c7b37a",
+        "type": "ui_group",
+        "name": "Server_Web",
+        "tab": "dac4f52147af6760",
+        "order": 1,
+        "disp": true,
+        "width": "22",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "02aeadf9b07e5f30",
+        "type": "ui_spacer",
+        "z": "06caaff6108ce5c3",
+        "name": "spacer",
+        "group": "734b5b45ad3ff782",
+        "order": 2,
+        "width": 2,
+        "height": 1
+    },
+    {
+        "id": "89e0e4a27e5ade86",
+        "type": "ui_spacer",
+        "z": "06caaff6108ce5c3",
+        "name": "spacer",
+        "group": "734b5b45ad3ff782",
+        "order": 4,
+        "width": 5,
+        "height": 1
+    },
+    {
+        "id": "faed578dd9efc663",
+        "type": "ui_spacer",
+        "z": "06caaff6108ce5c3",
+        "name": "spacer",
+        "group": "734b5b45ad3ff782",
+        "order": 5,
+        "width": 2,
+        "height": 1
+    },
+    {
+        "id": "403567f99f98166f",
+        "type": "ui_spacer",
+        "z": "06caaff6108ce5c3",
+        "name": "spacer",
+        "group": "734b5b45ad3ff782",
+        "order": 6,
+        "width": 5,
+        "height": 1
+    },
+    {
+        "id": "c8774066cb1a4a3a",
+        "type": "ui_spacer",
+        "z": "06caaff6108ce5c3",
+        "name": "spacer",
+        "group": "a56f8967af78bfb3",
+        "order": 1,
+        "width": 5,
+        "height": 1
+    },
+    {
+        "id": "e7d2e9d48eebb181",
+        "type": "ui_spacer",
+        "z": "06caaff6108ce5c3",
+        "name": "spacer",
+        "group": "a56f8967af78bfb3",
+        "order": 3,
+        "width": 1,
+        "height": 1
+    },
+    {
+        "id": "e7b5900a45c872de",
+        "type": "ui_spacer",
+        "z": "06caaff6108ce5c3",
+        "name": "spacer",
+        "group": "a56f8967af78bfb3",
+        "order": 6,
+        "width": 5,
+        "height": 1
+    },
+    {
+        "id": "e858287b8571e2b4",
+        "type": "ui_spacer",
+        "z": "06caaff6108ce5c3",
+        "name": "spacer",
+        "group": "a56f8967af78bfb3",
+        "order": 7,
+        "width": 24,
+        "height": 1
+    },
+    {
+        "id": "3c7f8b7f5a6d66cf",
+        "type": "ui_spacer",
+        "z": "06caaff6108ce5c3",
+        "name": "spacer",
+        "group": "a56f8967af78bfb3",
+        "order": 8,
+        "width": 5,
+        "height": 1
+    },
+    {
+        "id": "63f1d3a975e226fa",
+        "type": "ui_spacer",
+        "z": "06caaff6108ce5c3",
+        "name": "spacer",
+        "group": "a56f8967af78bfb3",
+        "order": 10,
+        "width": 1,
+        "height": 1
+    },
+    {
+        "id": "557aac25804e9f76",
+        "type": "ui_spacer",
+        "z": "06caaff6108ce5c3",
+        "name": "spacer",
+        "group": "a56f8967af78bfb3",
+        "order": 13,
+        "width": 5,
+        "height": 1
+    },
+    {
+        "id": "c0adc1c6d4c2219a",
+        "type": "ui_table",
+        "z": "fa72d0348083661b",
+        "group": "8280c1aab1567000",
+        "name": "R9_192.168.80.123",
+        "order": 1,
+        "width": 22,
+        "height": "5",
+        "columns": [],
+        "outputs": 1,
+        "cts": true,
+        "x": 910,
+        "y": 100,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "0f072959b9006dc3",
+        "type": "inject",
+        "z": "fa72d0348083661b",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "30",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 130,
+        "y": 100,
+        "wires": [
+            [
+                "2963fa8185d20731"
+            ]
+        ]
+    },
+    {
+        "id": "04ee12ab9e7b2518",
+        "type": "function",
+        "z": "fa72d0348083661b",
+        "name": "function 7",
+        "func": "\nmsg.payload = msg.payload.sensors;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 700,
+        "y": 100,
+        "wires": [
+            [
+                "c0adc1c6d4c2219a"
+            ]
+        ]
+    },
+    {
+        "id": "c80fe08675dd8408",
+        "type": "json",
+        "z": "fa72d0348083661b",
+        "name": "",
+        "property": "payload",
+        "action": "",
+        "pretty": false,
+        "x": 530,
+        "y": 100,
+        "wires": [
+            [
+                "04ee12ab9e7b2518"
+            ]
+        ]
+    },
+    {
+        "id": "2963fa8185d20731",
+        "type": "http request",
+        "z": "fa72d0348083661b",
+        "name": "",
+        "method": "GET",
+        "ret": "txt",
+        "paytoqs": "ignore",
+        "url": "http://127.0.0.1/api/table.json?content=sensors&id=2148&apitoken=GQBSSFAV6XLOGCZ3DX5CPHZCLJTKEDJZQUV6DXMVYA======",
+        "tls": "496e7aea4b3b4741",
+        "persist": true,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": true,
+        "headers": [],
+        "x": 330,
+        "y": 100,
+        "wires": [
+            [
+                "c80fe08675dd8408"
+            ]
+        ]
+    },
+    {
+        "id": "edcf28c1258aa6cc",
+        "type": "inject",
+        "z": "fa72d0348083661b",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "30",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 280,
+        "y": 520,
+        "wires": [
+            [
+                "4a8a22ac4b7398f8"
+            ]
+        ]
+    },
+    {
+        "id": "4a8a22ac4b7398f8",
+        "type": "http request",
+        "z": "fa72d0348083661b",
+        "name": "",
+        "method": "GET",
+        "ret": "txt",
+        "paytoqs": "ignore",
+        "url": "https://127.0.0.1/api/table.json?content=sensors&output=json&columns=objid,sensor,lastvalue,lastvalue_raw&id=2148&apitoken=GQBSSFAV6XLOGCZ3DX5CPHZCLJTKEDJZQUV6DXMVYA======",
+        "tls": "496e7aea4b3b4741",
+        "persist": true,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": true,
+        "headers": [],
+        "x": 480,
+        "y": 520,
+        "wires": [
+            [
+                "9e99caa9b403baba"
+            ]
+        ]
+    },
+    {
+        "id": "9e99caa9b403baba",
+        "type": "function",
+        "z": "fa72d0348083661b",
+        "name": "function 6",
+        "func": "var result = JSON.parse(msg.payload);\nresult = result.sensors;\nvar filteredData = {};\nfor(let i = 0; i < result.length; i++){\n    if(result[i].objid <= '2157'){\n        let key = `sensor_${i}`;\n        let value = result[i].lastvalue_raw;\n        filteredData[key] = value;\n    }\n}\nmsg.payload = filteredData;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 680,
+        "y": 520,
+        "wires": [
+            [
+                "3f9fc107795ef891",
+                "0e853b3f21d3f5ba",
+                "daf2cb79c365cc1a",
+                "d9887aa7ab7cf46c",
+                "22c81b7b9ab29bf1"
+            ]
+        ]
+    },
+    {
+        "id": "3f9fc107795ef891",
+        "type": "change",
+        "z": "fa72d0348083661b",
+        "name": "ping v2",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "msg.payload.sensor_0",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 340,
+        "y": 260,
+        "wires": [
+            [
+                "526262d10601fb33"
+            ]
+        ]
+    },
+    {
+        "id": "526262d10601fb33",
+        "type": "ui_chart",
+        "z": "fa72d0348083661b",
+        "name": "",
+        "group": "8280c1aab1567000",
+        "order": 2,
+        "width": "11",
+        "height": "5",
+        "label": "PING V2",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": true,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "30",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 620,
+        "y": 260,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "0e853b3f21d3f5ba",
+        "type": "change",
+        "z": "fa72d0348083661b",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "msg.payload.sensor_1",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 360,
+        "y": 340,
+        "wires": [
+            [
+                "13858d774969d733"
+            ]
+        ]
+    },
+    {
+        "id": "13858d774969d733",
+        "type": "ui_chart",
+        "z": "fa72d0348083661b",
+        "name": "",
+        "group": "8280c1aab1567000",
+        "order": 2,
+        "width": "11",
+        "height": "5",
+        "label": "SNMP Uptime V2",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": true,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "30",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 630,
+        "y": 340,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "daf2cb79c365cc1a",
+        "type": "change",
+        "z": "fa72d0348083661b",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "msg.payload.sensor_2",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 360,
+        "y": 420,
+        "wires": [
+            [
+                "056954f586652afd"
+            ]
+        ]
+    },
+    {
+        "id": "056954f586652afd",
+        "type": "ui_chart",
+        "z": "fa72d0348083661b",
+        "name": "",
+        "group": "8280c1aab1567000",
+        "order": 2,
+        "width": "11",
+        "height": "5",
+        "label": "Ethernet0/0 Traffic",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": true,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "30",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 630,
+        "y": 420,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "d9887aa7ab7cf46c",
+        "type": "change",
+        "z": "fa72d0348083661b",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "msg.payload.sensor_3",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 340,
+        "y": 620,
+        "wires": [
+            [
+                "f66ae142f02b4be3"
+            ]
+        ]
+    },
+    {
+        "id": "f66ae142f02b4be3",
+        "type": "ui_chart",
+        "z": "fa72d0348083661b",
+        "name": "",
+        "group": "8280c1aab1567000",
+        "order": 2,
+        "width": "11",
+        "height": "5",
+        "label": "Ethernet0/1 Traffic",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": true,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "30",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 610,
+        "y": 620,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "22c81b7b9ab29bf1",
+        "type": "change",
+        "z": "fa72d0348083661b",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "msg.payload.sensor_4",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 340,
+        "y": 700,
+        "wires": [
+            [
+                "90fe28494b4bab25"
+            ]
+        ]
+    },
+    {
+        "id": "90fe28494b4bab25",
+        "type": "ui_chart",
+        "z": "fa72d0348083661b",
+        "name": "",
+        "group": "8280c1aab1567000",
+        "order": 2,
+        "width": "11",
+        "height": "5",
+        "label": "Ethernet0/2 Traffic",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": true,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "30",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 610,
+        "y": 700,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "ea915537b4476e0b",
+        "type": "ui_table",
+        "z": "3ee55432c9e0d74a",
+        "group": "4d1cbcc3b453b7cc",
+        "name": "CORE1_192.168.12.2",
+        "order": 1,
+        "width": 22,
+        "height": 6,
+        "columns": [],
+        "outputs": 1,
+        "cts": true,
+        "x": 900,
+        "y": 60,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "7c60ec920515fbae",
+        "type": "inject",
+        "z": "3ee55432c9e0d74a",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "30",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 110,
+        "y": 60,
+        "wires": [
+            [
+                "e991c5263a86c78f"
+            ]
+        ]
+    },
+    {
+        "id": "39797ae96fb49d9e",
+        "type": "function",
+        "z": "3ee55432c9e0d74a",
+        "name": "function 8",
+        "func": "\nmsg.payload = msg.payload.sensors;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 640,
+        "y": 60,
+        "wires": [
+            [
+                "ea915537b4476e0b"
+            ]
+        ]
+    },
+    {
+        "id": "33ed2bd3d98583fa",
+        "type": "json",
+        "z": "3ee55432c9e0d74a",
+        "name": "",
+        "property": "payload",
+        "action": "",
+        "pretty": false,
+        "x": 470,
+        "y": 60,
+        "wires": [
+            [
+                "39797ae96fb49d9e"
+            ]
+        ]
+    },
+    {
+        "id": "e991c5263a86c78f",
+        "type": "http request",
+        "z": "3ee55432c9e0d74a",
+        "name": "",
+        "method": "GET",
+        "ret": "txt",
+        "paytoqs": "ignore",
+        "url": "http://127.0.0.1/api/table.json?content=sensors&id=2150&apitoken=GQBSSFAV6XLOGCZ3DX5CPHZCLJTKEDJZQUV6DXMVYA======",
+        "tls": "496e7aea4b3b4741",
+        "persist": true,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": true,
+        "headers": [],
+        "x": 290,
+        "y": 60,
+        "wires": [
+            [
+                "33ed2bd3d98583fa"
+            ]
+        ]
+    },
+    {
+        "id": "9e8b5b1bcb543763",
+        "type": "inject",
+        "z": "3ee55432c9e0d74a",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "30",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 390,
+        "y": 740,
+        "wires": [
+            [
+                "d400fbcd9a622e4d"
+            ]
+        ]
+    },
+    {
+        "id": "d400fbcd9a622e4d",
+        "type": "http request",
+        "z": "3ee55432c9e0d74a",
+        "name": "",
+        "method": "GET",
+        "ret": "txt",
+        "paytoqs": "ignore",
+        "url": "https://127.0.0.1/api/table.json?content=sensors&output=json&columns=objid,sensor,lastvalue,lastvalue_raw&id=2150&apitoken=GQBSSFAV6XLOGCZ3DX5CPHZCLJTKEDJZQUV6DXMVYA======",
+        "tls": "496e7aea4b3b4741",
+        "persist": true,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": true,
+        "headers": [],
+        "x": 590,
+        "y": 740,
+        "wires": [
+            [
+                "6a3e2a2a64915b25"
+            ]
+        ]
+    },
+    {
+        "id": "b5e5d287b3bf3e79",
+        "type": "ui_chart",
+        "z": "3ee55432c9e0d74a",
+        "name": "",
+        "group": "4d1cbcc3b453b7cc",
+        "order": 2,
+        "width": "11",
+        "height": "5",
+        "label": "PING V2",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": true,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "30",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 600,
+        "y": 180,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "6a3e2a2a64915b25",
+        "type": "function",
+        "z": "3ee55432c9e0d74a",
+        "name": "function 13",
+        "func": "var result = JSON.parse(msg.payload);\nresult = result.sensors;\nvar filteredData = {};\nfor(let i = 0; i < result.length; i++){\n    if(result[i].objid < \"2207\"){\n        let key = `sensor_${i}`;\n        let value = result[i].lastvalue_raw;\n        \n        filteredData[key] = value;\n    }\n}\nmsg.payload = filteredData;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 790,
+        "y": 740,
+        "wires": [
+            [
+                "2b7c1b3f6a396653",
+                "2a60a930083304d8",
+                "27837d5ac477ae23",
+                "cc970534c1cf55ef",
+                "be686e1792ca6f1c",
+                "83331edb57d0f8b4",
+                "80ce49da22d7f832",
+                "42989e86a7636102",
+                "2b5d23cf0c3f502f",
+                "060f473842914769",
+                "2f46f75aa2466450"
+            ]
+        ]
+    },
+    {
+        "id": "d3462c7633850ab2",
+        "type": "ui_chart",
+        "z": "3ee55432c9e0d74a",
+        "name": "",
+        "group": "4d1cbcc3b453b7cc",
+        "order": 2,
+        "width": "11",
+        "height": "5",
+        "label": "SNMP Uptime V2",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": true,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "30",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 610,
+        "y": 260,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "1ac633ed2962f6a7",
+        "type": "ui_chart",
+        "z": "3ee55432c9e0d74a",
+        "name": "",
+        "group": "4d1cbcc3b453b7cc",
+        "order": 2,
+        "width": "11",
+        "height": "5",
+        "label": "Ethernet0/0 Traffic",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": true,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "30",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 610,
+        "y": 340,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "4db86d23735514ea",
+        "type": "ui_chart",
+        "z": "3ee55432c9e0d74a",
+        "name": "",
+        "group": "4d1cbcc3b453b7cc",
+        "order": 2,
+        "width": "11",
+        "height": "5",
+        "label": "Ethernet0/1 Traffic",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": true,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "30",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 610,
+        "y": 420,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "b7f26d6e37047cd0",
+        "type": "ui_chart",
+        "z": "3ee55432c9e0d74a",
+        "name": "",
+        "group": "4d1cbcc3b453b7cc",
+        "order": 2,
+        "width": "11",
+        "height": "5",
+        "label": "Ethernet0/2 Traffic",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": true,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "30",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 610,
+        "y": 500,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "40ad854baa6519e6",
+        "type": "ui_chart",
+        "z": "3ee55432c9e0d74a",
+        "name": "",
+        "group": "4d1cbcc3b453b7cc",
+        "order": 2,
+        "width": "11",
+        "height": "5",
+        "label": "Ethernet0/3 Traffic",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": true,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "30",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 570,
+        "y": 580,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "d95f0701d0709323",
+        "type": "ui_chart",
+        "z": "3ee55432c9e0d74a",
+        "name": "",
+        "group": "4d1cbcc3b453b7cc",
+        "order": 2,
+        "width": "11",
+        "height": "5",
+        "label": "Ethernet1/0 Traffic",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": true,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "30",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 570,
+        "y": 660,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "63a6b28a03fa0c1f",
+        "type": "ui_chart",
+        "z": "3ee55432c9e0d74a",
+        "name": "",
+        "group": "4d1cbcc3b453b7cc",
+        "order": 2,
+        "width": "11",
+        "height": "5",
+        "label": "Ethernet1/1 Traffic",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": true,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "30",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 670,
+        "y": 840,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "d7e9e444de41234f",
+        "type": "ui_chart",
+        "z": "3ee55432c9e0d74a",
+        "name": "",
+        "group": "4d1cbcc3b453b7cc",
+        "order": 2,
+        "width": "11",
+        "height": "5",
+        "label": "Port-channel1 Traffic",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": true,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "30",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 680,
+        "y": 940,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "df9c953a7b431f5d",
+        "type": "ui_chart",
+        "z": "3ee55432c9e0d74a",
+        "name": "",
+        "group": "4d1cbcc3b453b7cc",
+        "order": 2,
+        "width": "11",
+        "height": "5",
+        "label": "Vlan10 Traffic",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": true,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "30",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 660,
+        "y": 1020,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "0704833ffd540652",
+        "type": "ui_chart",
+        "z": "3ee55432c9e0d74a",
+        "name": "",
+        "group": "4d1cbcc3b453b7cc",
+        "order": 2,
+        "width": "11",
+        "height": "5",
+        "label": "Vlan20 Traffic",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": true,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "30",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 660,
+        "y": 1100,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "2b7c1b3f6a396653",
+        "type": "change",
+        "z": "3ee55432c9e0d74a",
+        "name": "ping v2",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "msg.payload.sensor_0",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 320,
+        "y": 180,
+        "wires": [
+            [
+                "b5e5d287b3bf3e79"
+            ]
+        ]
+    },
+    {
+        "id": "cc970534c1cf55ef",
+        "type": "change",
+        "z": "3ee55432c9e0d74a",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "msg.payload.sensor_3",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 340,
+        "y": 420,
+        "wires": [
+            [
+                "4db86d23735514ea"
+            ]
+        ]
+    },
+    {
+        "id": "2b5d23cf0c3f502f",
+        "type": "change",
+        "z": "3ee55432c9e0d74a",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "msg.payload.sensor_8",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 360,
+        "y": 940,
+        "wires": [
+            [
+                "d7e9e444de41234f"
+            ]
+        ]
+    },
+    {
+        "id": "83331edb57d0f8b4",
+        "type": "change",
+        "z": "3ee55432c9e0d74a",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "msg.payload.sensor_5",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 340,
+        "y": 580,
+        "wires": [
+            [
+                "40ad854baa6519e6"
+            ]
+        ]
+    },
+    {
+        "id": "80ce49da22d7f832",
+        "type": "change",
+        "z": "3ee55432c9e0d74a",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "msg.payload.sensor_6",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 340,
+        "y": 660,
+        "wires": [
+            [
+                "d95f0701d0709323"
+            ]
+        ]
+    },
+    {
+        "id": "42989e86a7636102",
+        "type": "change",
+        "z": "3ee55432c9e0d74a",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "msg.payload.sensor_7",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 360,
+        "y": 840,
+        "wires": [
+            [
+                "63a6b28a03fa0c1f"
+            ]
+        ]
+    },
+    {
+        "id": "2f46f75aa2466450",
+        "type": "change",
+        "z": "3ee55432c9e0d74a",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "msg.payload.sensor_10",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 360,
+        "y": 1100,
+        "wires": [
+            [
+                "0704833ffd540652"
+            ]
+        ]
+    },
+    {
+        "id": "be686e1792ca6f1c",
+        "type": "change",
+        "z": "3ee55432c9e0d74a",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "msg.payload.sensor_4",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 340,
+        "y": 500,
+        "wires": [
+            [
+                "b7f26d6e37047cd0"
+            ]
+        ]
+    },
+    {
+        "id": "060f473842914769",
+        "type": "change",
+        "z": "3ee55432c9e0d74a",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "msg.payload.sensor_9",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 360,
+        "y": 1020,
+        "wires": [
+            [
+                "df9c953a7b431f5d"
+            ]
+        ]
+    },
+    {
+        "id": "2a60a930083304d8",
+        "type": "change",
+        "z": "3ee55432c9e0d74a",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "msg.payload.sensor_1",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 340,
+        "y": 260,
+        "wires": [
+            [
+                "d3462c7633850ab2"
+            ]
+        ]
+    },
+    {
+        "id": "27837d5ac477ae23",
+        "type": "change",
+        "z": "3ee55432c9e0d74a",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "msg.payload.sensor_2",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 340,
+        "y": 340,
+        "wires": [
+            [
+                "1ac633ed2962f6a7"
+            ]
+        ]
+    },
+    {
+        "id": "f7376eb774f0cdce",
+        "type": "ui_table",
+        "z": "d80ebf4da97ce8a6",
+        "group": "8440f513942d7d3a",
+        "name": "CORE1_192.168.13.2",
+        "order": 1,
+        "width": 22,
+        "height": 6,
+        "columns": [],
+        "outputs": 1,
+        "cts": true,
+        "x": 900,
+        "y": 80,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "49e65f87c9ab8ff5",
+        "type": "inject",
+        "z": "d80ebf4da97ce8a6",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "30",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 130,
+        "y": 80,
+        "wires": [
+            [
+                "8923fdd029503771"
+            ]
+        ]
+    },
+    {
+        "id": "bf91e3225f99e792",
+        "type": "function",
+        "z": "d80ebf4da97ce8a6",
+        "name": "function 9",
+        "func": "\nmsg.payload = msg.payload.sensors;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 660,
+        "y": 80,
+        "wires": [
+            [
+                "f7376eb774f0cdce"
+            ]
+        ]
+    },
+    {
+        "id": "d40cf44776c4be94",
+        "type": "json",
+        "z": "d80ebf4da97ce8a6",
+        "name": "",
+        "property": "payload",
+        "action": "",
+        "pretty": false,
+        "x": 490,
+        "y": 80,
+        "wires": [
+            [
+                "bf91e3225f99e792"
+            ]
+        ]
+    },
+    {
+        "id": "8923fdd029503771",
+        "type": "http request",
+        "z": "d80ebf4da97ce8a6",
+        "name": "",
+        "method": "GET",
+        "ret": "txt",
+        "paytoqs": "ignore",
+        "url": "http://127.0.0.1/api/table.json?content=sensors&id=2151&apitoken=GQBSSFAV6XLOGCZ3DX5CPHZCLJTKEDJZQUV6DXMVYA======",
+        "tls": "496e7aea4b3b4741",
+        "persist": true,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": true,
+        "headers": [],
+        "x": 310,
+        "y": 80,
+        "wires": [
+            [
+                "d40cf44776c4be94"
+            ]
+        ]
+    },
+    {
+        "id": "97e8a2854a3a2df4",
+        "type": "inject",
+        "z": "d80ebf4da97ce8a6",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "30",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 450,
+        "y": 820,
+        "wires": [
+            [
+                "c245a878eaad0fa5"
+            ]
+        ]
+    },
+    {
+        "id": "c245a878eaad0fa5",
+        "type": "http request",
+        "z": "d80ebf4da97ce8a6",
+        "name": "",
+        "method": "GET",
+        "ret": "txt",
+        "paytoqs": "ignore",
+        "url": "https://127.0.0.1/api/table.json?content=sensors&output=json&columns=objid,sensor,lastvalue,lastvalue_raw&id=2151&apitoken=GQBSSFAV6XLOGCZ3DX5CPHZCLJTKEDJZQUV6DXMVYA======",
+        "tls": "496e7aea4b3b4741",
+        "persist": true,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": true,
+        "headers": [],
+        "x": 650,
+        "y": 820,
+        "wires": [
+            [
+                "fb6fc6097ab834a5"
+            ]
+        ]
+    },
+    {
+        "id": "b7308218b7280b36",
+        "type": "ui_chart",
+        "z": "d80ebf4da97ce8a6",
+        "name": "",
+        "group": "8440f513942d7d3a",
+        "order": 2,
+        "width": "11",
+        "height": "5",
+        "label": "PING V2",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": true,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "30",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 660,
+        "y": 260,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "fb6fc6097ab834a5",
+        "type": "function",
+        "z": "d80ebf4da97ce8a6",
+        "name": "function 25",
+        "func": "var result = JSON.parse(msg.payload);\nresult = result.sensors;\nvar filteredData = {};\nfor(let i = 0; i < result.length; i++){\n    if(result[i].objid < \"2189\"){\n        let key = `sensor_${i}`;\n        let value = result[i].lastvalue_raw;\n        \n        filteredData[key] = value;\n    }\n}\nmsg.payload = filteredData;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 850,
+        "y": 820,
+        "wires": [
+            [
+                "7148c5af078de823",
+                "6308a49a48910e94",
+                "224d047ec270cdaf",
+                "232a311756b7f1bb",
+                "92c756fb89e0536a",
+                "c1d32c1ca081bb0b",
+                "fb4e84a23939b89b",
+                "a0b7713970da88da",
+                "fe2bcc91b6a1313e",
+                "a1e2272b1af0880b",
+                "4ce6043d53da98b4"
+            ]
+        ]
+    },
+    {
+        "id": "ef050c01cf9d6fe9",
+        "type": "ui_chart",
+        "z": "d80ebf4da97ce8a6",
+        "name": "",
+        "group": "8440f513942d7d3a",
+        "order": 2,
+        "width": "11",
+        "height": "5",
+        "label": "SNMP Uptime V2",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": true,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "30",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 670,
+        "y": 340,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "ace7dada1adfe790",
+        "type": "ui_chart",
+        "z": "d80ebf4da97ce8a6",
+        "name": "",
+        "group": "8440f513942d7d3a",
+        "order": 2,
+        "width": "11",
+        "height": "5",
+        "label": "Ethernet0/0 Traffic",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": true,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "30",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 670,
+        "y": 420,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "278697037f74c896",
+        "type": "ui_chart",
+        "z": "d80ebf4da97ce8a6",
+        "name": "",
+        "group": "8440f513942d7d3a",
+        "order": 2,
+        "width": "11",
+        "height": "5",
+        "label": "Ethernet0/1 Traffic",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": true,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "30",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 670,
+        "y": 500,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "8b14273228b0fa34",
+        "type": "ui_chart",
+        "z": "d80ebf4da97ce8a6",
+        "name": "",
+        "group": "8440f513942d7d3a",
+        "order": 2,
+        "width": "11",
+        "height": "5",
+        "label": "Ethernet0/2 Traffic",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": true,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "30",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 670,
+        "y": 580,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "2f11c7e312a78319",
+        "type": "ui_chart",
+        "z": "d80ebf4da97ce8a6",
+        "name": "",
+        "group": "8440f513942d7d3a",
+        "order": 2,
+        "width": "11",
+        "height": "5",
+        "label": "Ethernet0/3 Traffic",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": true,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "30",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 630,
+        "y": 660,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "d3eded924dba1e89",
+        "type": "ui_chart",
+        "z": "d80ebf4da97ce8a6",
+        "name": "",
+        "group": "8440f513942d7d3a",
+        "order": 2,
+        "width": "11",
+        "height": "5",
+        "label": "Ethernet1/0 Traffic",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": true,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "30",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 630,
+        "y": 740,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "b4ed28739a3e830d",
+        "type": "ui_chart",
+        "z": "d80ebf4da97ce8a6",
+        "name": "",
+        "group": "8440f513942d7d3a",
+        "order": 2,
+        "width": "11",
+        "height": "5",
+        "label": "Ethernet1/1 Traffic",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": true,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "30",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 730,
+        "y": 920,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "0e904338f1b9d206",
+        "type": "ui_chart",
+        "z": "d80ebf4da97ce8a6",
+        "name": "",
+        "group": "8440f513942d7d3a",
+        "order": 2,
+        "width": "11",
+        "height": "5",
+        "label": "Port-channel1 Traffic",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": true,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "30",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 740,
+        "y": 1020,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "f18b448e81a436a3",
+        "type": "ui_chart",
+        "z": "d80ebf4da97ce8a6",
+        "name": "",
+        "group": "8440f513942d7d3a",
+        "order": 2,
+        "width": "11",
+        "height": "5",
+        "label": "Vlan10 Traffic",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": true,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "30",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 740,
+        "y": 1100,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "a54493c6acd2c883",
+        "type": "ui_chart",
+        "z": "d80ebf4da97ce8a6",
+        "name": "",
+        "group": "8440f513942d7d3a",
+        "order": 2,
+        "width": "11",
+        "height": "5",
+        "label": "Vlan20 Traffic",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": true,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "30",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 740,
+        "y": 1180,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "7148c5af078de823",
+        "type": "change",
+        "z": "d80ebf4da97ce8a6",
+        "name": "ping v2",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "msg.payload.sensor_0",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 380,
+        "y": 260,
+        "wires": [
+            [
+                "b7308218b7280b36"
+            ]
+        ]
+    },
+    {
+        "id": "232a311756b7f1bb",
+        "type": "change",
+        "z": "d80ebf4da97ce8a6",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "msg.payload.sensor_3",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 400,
+        "y": 500,
+        "wires": [
+            [
+                "278697037f74c896"
+            ]
+        ]
+    },
+    {
+        "id": "fe2bcc91b6a1313e",
+        "type": "change",
+        "z": "d80ebf4da97ce8a6",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "msg.payload.sensor_8",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 420,
+        "y": 1020,
+        "wires": [
+            [
+                "0e904338f1b9d206"
+            ]
+        ]
+    },
+    {
+        "id": "c1d32c1ca081bb0b",
+        "type": "change",
+        "z": "d80ebf4da97ce8a6",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "msg.payload.sensor_5",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 400,
+        "y": 660,
+        "wires": [
+            [
+                "2f11c7e312a78319"
+            ]
+        ]
+    },
+    {
+        "id": "fb4e84a23939b89b",
+        "type": "change",
+        "z": "d80ebf4da97ce8a6",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "msg.payload.sensor_6",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 400,
+        "y": 740,
+        "wires": [
+            [
+                "d3eded924dba1e89"
+            ]
+        ]
+    },
+    {
+        "id": "a0b7713970da88da",
+        "type": "change",
+        "z": "d80ebf4da97ce8a6",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "msg.payload.sensor_7",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 420,
+        "y": 920,
+        "wires": [
+            [
+                "b4ed28739a3e830d"
+            ]
+        ]
+    },
+    {
+        "id": "4ce6043d53da98b4",
+        "type": "change",
+        "z": "d80ebf4da97ce8a6",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "msg.payload.sensor_10",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 420,
+        "y": 1180,
+        "wires": [
+            [
+                "a54493c6acd2c883"
+            ]
+        ]
+    },
+    {
+        "id": "92c756fb89e0536a",
+        "type": "change",
+        "z": "d80ebf4da97ce8a6",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "msg.payload.sensor_4",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 400,
+        "y": 580,
+        "wires": [
+            [
+                "8b14273228b0fa34"
+            ]
+        ]
+    },
+    {
+        "id": "a1e2272b1af0880b",
+        "type": "change",
+        "z": "d80ebf4da97ce8a6",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "msg.payload.sensor_9",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 420,
+        "y": 1100,
+        "wires": [
+            [
+                "f18b448e81a436a3"
+            ]
+        ]
+    },
+    {
+        "id": "6308a49a48910e94",
+        "type": "change",
+        "z": "d80ebf4da97ce8a6",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "msg.payload.sensor_1",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 400,
+        "y": 340,
+        "wires": [
+            [
+                "ef050c01cf9d6fe9"
+            ]
+        ]
+    },
+    {
+        "id": "224d047ec270cdaf",
+        "type": "change",
+        "z": "d80ebf4da97ce8a6",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "msg.payload.sensor_2",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 400,
+        "y": 420,
+        "wires": [
+            [
+                "ace7dada1adfe790"
+            ]
+        ]
+    },
+    {
+        "id": "06937ca20b6982c1",
+        "type": "ui_table",
+        "z": "d8949f34b55b21ca",
+        "group": "2873879628c7b37a",
+        "name": "CORE1_192.168.12.2",
+        "order": 1,
+        "width": 22,
+        "height": 6,
+        "columns": [],
+        "outputs": 1,
+        "cts": true,
+        "x": 900,
+        "y": 60,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "a427bd99cb0d0f0d",
+        "type": "inject",
+        "z": "d8949f34b55b21ca",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "30",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 170,
+        "y": 60,
+        "wires": [
+            [
+                "fb90f1979018e4c0"
+            ]
+        ]
+    },
+    {
+        "id": "9c540422481a926d",
+        "type": "function",
+        "z": "d8949f34b55b21ca",
+        "name": "function 10",
+        "func": "\nmsg.payload = msg.payload.sensors;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 670,
+        "y": 60,
+        "wires": [
+            [
+                "06937ca20b6982c1"
+            ]
+        ]
+    },
+    {
+        "id": "d529abdbfe523ef8",
+        "type": "json",
+        "z": "d8949f34b55b21ca",
+        "name": "",
+        "property": "payload",
+        "action": "",
+        "pretty": false,
+        "x": 510,
+        "y": 60,
+        "wires": [
+            [
+                "9c540422481a926d"
+            ]
+        ]
+    },
+    {
+        "id": "fb90f1979018e4c0",
+        "type": "http request",
+        "z": "d8949f34b55b21ca",
+        "name": "",
+        "method": "GET",
+        "ret": "txt",
+        "paytoqs": "ignore",
+        "url": "http://127.0.0.1/api/table.json?content=sensors&id=2209&apitoken=GQBSSFAV6XLOGCZ3DX5CPHZCLJTKEDJZQUV6DXMVYA======",
+        "tls": "496e7aea4b3b4741",
+        "persist": true,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": true,
+        "headers": [],
+        "x": 350,
+        "y": 60,
+        "wires": [
+            [
+                "d529abdbfe523ef8"
+            ]
+        ]
+    },
+    {
+        "id": "b805364d4c4a2429",
+        "type": "inject",
+        "z": "d8949f34b55b21ca",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "30",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 390,
+        "y": 740,
+        "wires": [
+            [
+                "3a51c5dd23bdd8f5"
+            ]
+        ]
+    },
+    {
+        "id": "3a51c5dd23bdd8f5",
+        "type": "http request",
+        "z": "d8949f34b55b21ca",
+        "name": "",
+        "method": "GET",
+        "ret": "txt",
+        "paytoqs": "ignore",
+        "url": "https://127.0.0.1/api/table.json?content=sensors&output=json&columns=objid,sensor,lastvalue,lastvalue_raw&id=2209&apitoken=GQBSSFAV6XLOGCZ3DX5CPHZCLJTKEDJZQUV6DXMVYA======",
+        "tls": "496e7aea4b3b4741",
+        "persist": true,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": true,
+        "headers": [],
+        "x": 590,
+        "y": 740,
+        "wires": [
+            [
+                "7e9a7fe98f53a2c8"
+            ]
+        ]
+    },
+    {
+        "id": "0553655ec8b725ba",
+        "type": "ui_chart",
+        "z": "d8949f34b55b21ca",
+        "name": "",
+        "group": "2873879628c7b37a",
+        "order": 2,
+        "width": "11",
+        "height": "5",
+        "label": "PING V2",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": true,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "30",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 600,
+        "y": 180,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "7e9a7fe98f53a2c8",
+        "type": "function",
+        "z": "d8949f34b55b21ca",
+        "name": "function 11",
+        "func": "var result = JSON.parse(msg.payload);\nresult = result.sensors;\nvar filteredData = {};\nfor(let i = 0; i < result.length; i++){\n    if(result[i].objid < \"2217\"){\n        let key = `sensor_${i}`;\n        let value = result[i].lastvalue_raw;\n        \n        filteredData[key] = value;\n    }\n}\nmsg.payload = filteredData;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 790,
+        "y": 740,
+        "wires": [
+            [
+                "a38662583017e69c",
+                "301f95d5520b6cec",
+                "4cbec4bd6dae9879",
+                "994ebe5ec04a4c81",
+                "6c29a9439613b6b6",
+                "f44bc8eda5c00fd2",
+                "089222328e3a7778"
+            ]
+        ]
+    },
+    {
+        "id": "b7039310575035f8",
+        "type": "ui_chart",
+        "z": "d8949f34b55b21ca",
+        "name": "",
+        "group": "2873879628c7b37a",
+        "order": 2,
+        "width": "11",
+        "height": "5",
+        "label": "CPU Load",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": true,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "30",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 590,
+        "y": 260,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "a665ec02cb563b1e",
+        "type": "ui_chart",
+        "z": "d8949f34b55b21ca",
+        "name": "",
+        "group": "2873879628c7b37a",
+        "order": 2,
+        "width": "11",
+        "height": "5",
+        "label": "Disk Free",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": true,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "30",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 580,
+        "y": 340,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "5795adfc5b74415c",
+        "type": "ui_chart",
+        "z": "d8949f34b55b21ca",
+        "name": "",
+        "group": "2873879628c7b37a",
+        "order": 2,
+        "width": "11",
+        "height": "5",
+        "label": "Memory",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": true,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "30",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 580,
+        "y": 420,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "ca9664a87083735d",
+        "type": "ui_chart",
+        "z": "d8949f34b55b21ca",
+        "name": "",
+        "group": "2873879628c7b37a",
+        "order": 2,
+        "width": "11",
+        "height": "5",
+        "label": "Pagefile Usage",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": true,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "30",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 600,
+        "y": 500,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "06c550375a37b60f",
+        "type": "ui_chart",
+        "z": "d8949f34b55b21ca",
+        "name": "",
+        "group": "2873879628c7b37a",
+        "order": 2,
+        "width": "11",
+        "height": "5",
+        "label": "Network Traffic",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": true,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "30",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 560,
+        "y": 580,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "8270f9f8f8767913",
+        "type": "ui_chart",
+        "z": "d8949f34b55b21ca",
+        "name": "",
+        "group": "2873879628c7b37a",
+        "order": 2,
+        "width": "11",
+        "height": "5",
+        "label": "Uptime",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": true,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "30",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 540,
+        "y": 660,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "a38662583017e69c",
+        "type": "change",
+        "z": "d8949f34b55b21ca",
+        "name": "ping v2",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "msg.payload.sensor_0",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 320,
+        "y": 180,
+        "wires": [
+            [
+                "0553655ec8b725ba"
+            ]
+        ]
+    },
+    {
+        "id": "994ebe5ec04a4c81",
+        "type": "change",
+        "z": "d8949f34b55b21ca",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "msg.payload.sensor_3",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 340,
+        "y": 420,
+        "wires": [
+            [
+                "5795adfc5b74415c"
+            ]
+        ]
+    },
+    {
+        "id": "f44bc8eda5c00fd2",
+        "type": "change",
+        "z": "d8949f34b55b21ca",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "msg.payload.sensor_5",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 340,
+        "y": 580,
+        "wires": [
+            [
+                "06c550375a37b60f"
+            ]
+        ]
+    },
+    {
+        "id": "089222328e3a7778",
+        "type": "change",
+        "z": "d8949f34b55b21ca",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "msg.payload.sensor_6",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 340,
+        "y": 660,
+        "wires": [
+            [
+                "8270f9f8f8767913"
+            ]
+        ]
+    },
+    {
+        "id": "6c29a9439613b6b6",
+        "type": "change",
+        "z": "d8949f34b55b21ca",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "msg.payload.sensor_4",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 340,
+        "y": 500,
+        "wires": [
+            [
+                "ca9664a87083735d"
+            ]
+        ]
+    },
+    {
+        "id": "301f95d5520b6cec",
+        "type": "change",
+        "z": "d8949f34b55b21ca",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "msg.payload.sensor_1",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 340,
+        "y": 260,
+        "wires": [
+            [
+                "b7039310575035f8"
+            ]
+        ]
+    },
+    {
+        "id": "4cbec4bd6dae9879",
+        "type": "change",
+        "z": "d8949f34b55b21ca",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "msg.payload.sensor_2",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 340,
+        "y": 340,
+        "wires": [
+            [
+                "a665ec02cb563b1e"
+            ]
+        ]
+    },
+    {
+        "id": "051dc1f46275efe3",
+        "type": "mqtt in",
+        "z": "06caaff6108ce5c3",
+        "name": "",
+        "topic": "from-esp32/#",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "341d2395f4d0f4e0",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 130,
+        "y": 320,
+        "wires": [
+            [
+                "f01da47c0647528e",
+                "2c9be6ebf52decce",
+                "33d566c439dea6a6",
+                "84594b128979ca9c",
+                "0d51cfa77ce381ba"
+            ]
+        ]
+    },
+    {
+        "id": "d3dd75b8ca8b32ce",
+        "type": "ui_gauge",
+        "z": "06caaff6108ce5c3",
+        "name": "",
+        "group": "a56f8967af78bfb3",
+        "order": 4,
+        "width": 5,
+        "height": 4,
+        "gtype": "gage",
+        "title": "Nhiệt độ",
+        "label": "°C",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "100",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 600,
+        "y": 340,
+        "wires": []
+    },
+    {
+        "id": "f01da47c0647528e",
+        "type": "function",
+        "z": "06caaff6108ce5c3",
+        "name": "function 1",
+        "func": "if (msg.topic !== \"from-esp32/temp\") return;\n\nlet temp = msg.payload;\nmsg.payload = temp;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 360,
+        "y": 380,
+        "wires": [
+            [
+                "d3dd75b8ca8b32ce",
+                "56e23b5320f0910c"
+            ]
+        ]
+    },
+    {
+        "id": "2c9be6ebf52decce",
+        "type": "function",
+        "z": "06caaff6108ce5c3",
+        "name": "function 2",
+        "func": "if(msg.topic !== \"from-esp32/humi\") return;\n\nlet temp = msg.payload;\nmsg.payload = temp;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 360,
+        "y": 520,
+        "wires": [
+            [
+                "f395024e67bf7955",
+                "2d04a63df43bd2e8"
+            ]
+        ]
+    },
+    {
+        "id": "f395024e67bf7955",
+        "type": "ui_gauge",
+        "z": "06caaff6108ce5c3",
+        "name": "",
+        "group": "a56f8967af78bfb3",
+        "order": 11,
+        "width": 5,
+        "height": 4,
+        "gtype": "gage",
+        "title": "Độ ẩm",
+        "label": "%",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "100",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 650,
+        "y": 480,
+        "wires": []
+    },
+    {
+        "id": "56e23b5320f0910c",
+        "type": "ui_chart",
+        "z": "06caaff6108ce5c3",
+        "name": "",
+        "group": "a56f8967af78bfb3",
+        "order": 5,
+        "width": 19,
+        "height": 5,
+        "label": "Đồ thị nhiệt độ",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "1",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 600,
+        "y": 420,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "2d04a63df43bd2e8",
+        "type": "ui_chart",
+        "z": "06caaff6108ce5c3",
+        "name": "",
+        "group": "a56f8967af78bfb3",
+        "order": 12,
+        "width": 19,
+        "height": 5,
+        "label": "Đồ thị độ ẩm",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "1",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 650,
+        "y": 560,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "60e671e447070a34",
+        "type": "mqtt out",
+        "z": "06caaff6108ce5c3",
+        "name": "to-esp32",
+        "topic": "",
+        "qos": "1",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "341d2395f4d0f4e0",
+        "x": 940,
+        "y": 640,
+        "wires": []
+    },
+    {
+        "id": "5bc3e13d1f0e35b8",
+        "type": "function",
+        "z": "06caaff6108ce5c3",
+        "name": "function 4",
+        "func": "let input = msg.payload;\nif(input===true){\n    msg.topic = \"to-esp32/fan/on\";\n}else{\n    msg.topic = \"to-esp32/fan/off\";\n}\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 720,
+        "y": 720,
+        "wires": [
+            [
+                "60e671e447070a34",
+                "abec746bb5d5379d"
+            ]
+        ]
+    },
+    {
+        "id": "13bfe679392b9f66",
+        "type": "ui_switch",
+        "z": "06caaff6108ce5c3",
+        "name": "FAN SWITCH",
+        "label": "FAN SWITCH",
+        "tooltip": "",
+        "group": "734b5b45ad3ff782",
+        "order": 1,
+        "width": 4,
+        "height": 2,
+        "passthru": true,
+        "decouple": "false",
+        "topic": "topic",
+        "topicType": "msg",
+        "style": "",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "officon": "",
+        "offcolor": "",
+        "animate": false,
+        "className": "",
+        "x": 520,
+        "y": 720,
+        "wires": [
+            [
+                "5bc3e13d1f0e35b8"
+            ]
+        ]
+    },
+    {
+        "id": "eac322e8d2be1f31",
+        "type": "ui_led",
+        "z": "06caaff6108ce5c3",
+        "order": 1,
+        "group": "fea7ed16e79e9361",
+        "width": 8,
+        "height": 2,
+        "label": "TRẠNG THÁI KẾT NỐI",
+        "labelPlacement": "left",
+        "labelAlignment": "left",
+        "colorForValue": [
+            {
+                "color": "#ff0000",
+                "value": "false",
+                "valueType": "bool"
+            },
+            {
+                "color": "#008000",
+                "value": "true",
+                "valueType": "bool"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showGlow": true,
+        "name": "",
+        "x": 870,
+        "y": 60,
+        "wires": []
+    },
+    {
+        "id": "9d379b8119e24c2e",
+        "type": "mqtt in",
+        "z": "06caaff6108ce5c3",
+        "name": "",
+        "topic": "from-esp32/status",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "341d2395f4d0f4e0",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 370,
+        "y": 60,
+        "wires": [
+            [
+                "a5692253e2cb706d"
+            ]
+        ]
+    },
+    {
+        "id": "a5692253e2cb706d",
+        "type": "function",
+        "z": "06caaff6108ce5c3",
+        "name": "function 5",
+        "func": "if(msg.payload == \"online\") {\n     msg.payload = true; \n    }\nelse{ \n    msg.payload = false; \n    }\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 620,
+        "y": 60,
+        "wires": [
+            [
+                "eac322e8d2be1f31"
+            ]
+        ]
+    },
+    {
+        "id": "abec746bb5d5379d",
+        "type": "ui_led",
+        "z": "06caaff6108ce5c3",
+        "order": 3,
+        "group": "734b5b45ad3ff782",
+        "width": 5,
+        "height": 2,
+        "label": "",
+        "labelPlacement": "left",
+        "labelAlignment": "left",
+        "colorForValue": [
+            {
+                "color": "#ff0000",
+                "value": "false",
+                "valueType": "bool"
+            },
+            {
+                "color": "#008000",
+                "value": "true",
+                "valueType": "bool"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showGlow": true,
+        "name": "notice fan",
+        "x": 940,
+        "y": 760,
+        "wires": []
+    },
+    {
+        "id": "33d566c439dea6a6",
+        "type": "function",
+        "z": "06caaff6108ce5c3",
+        "name": "function 12",
+        "func": "if (msg.topic === \"from-esp32/temp\") {\n    context.set(\"temp\", Number(msg.payload));\n}\n\nif (msg.topic === \"from-esp32/humi\") {\n    context.set(\"humi\", Number(msg.payload));\n}\n\nlet temp = context.get(\"temp\");\nlet humi = context.get(\"humi\");\n\nif (temp == null || humi == null) {\n    return null;\n}\n\n// trạng thái hiện tại\nlet currentState = !(temp > 30 || humi > 90); // true = bình thường, false = cảnh báo\n\n// trạng thái trước đó\nlet lastState = context.get(\"lastState\");\n\n// nếu chưa có trạng thái trước → lưu và gửi luôn 1 lần đầu\nif (lastState === undefined) {\n    context.set(\"lastState\", currentState);\n    msg.payload = currentState;\n    return msg;\n}\n\n// nếu KHÔNG thay đổi → không gửi\nif (currentState === lastState) {\n    return null;\n}\n\n// nếu CÓ thay đổi → gửi 1 lần\ncontext.set(\"lastState\", currentState);\nmsg.payload = currentState;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 370,
+        "y": 200,
+        "wires": [
+            [
+                "80977ebd18bc5dc1"
+            ]
+        ]
+    },
+    {
+        "id": "80977ebd18bc5dc1",
+        "type": "ui_led",
+        "z": "06caaff6108ce5c3",
+        "order": 2,
+        "group": "fea7ed16e79e9361",
+        "width": 8,
+        "height": 2,
+        "label": "NGƯỠNG CẢNH BÁO",
+        "labelPlacement": "left",
+        "labelAlignment": "left",
+        "colorForValue": [
+            {
+                "color": "#ff0000",
+                "value": "false",
+                "valueType": "bool"
+            },
+            {
+                "color": "#008000",
+                "value": "true",
+                "valueType": "bool"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showGlow": true,
+        "name": "",
+        "x": 610,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "a57ac4f6b89c66f7",
+        "type": "mqtt in",
+        "z": "06caaff6108ce5c3",
+        "name": "",
+        "topic": "from-esp32/fan/status",
+        "qos": "1",
+        "datatype": "auto-detect",
+        "broker": "341d2395f4d0f4e0",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 120,
+        "y": 720,
+        "wires": [
+            [
+                "6561e9b37a1b5686"
+            ]
+        ]
+    },
+    {
+        "id": "6561e9b37a1b5686",
+        "type": "function",
+        "z": "06caaff6108ce5c3",
+        "name": "function 3",
+        "func": "let stateFan = msg.payload;\nif(stateFan == \"ON\"){\n    msg.payload = true;\n}else{\n    msg.payload = false;\n}\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 320,
+        "y": 720,
+        "wires": [
+            [
+                "13bfe679392b9f66"
+            ]
+        ]
+    },
+    {
+        "id": "ee642ae3cc8378c2",
+        "type": "mqtt in",
+        "z": "06caaff6108ce5c3",
+        "name": "",
+        "topic": "from-esp32/temp",
+        "qos": "1",
+        "datatype": "auto-detect",
+        "broker": "341d2395f4d0f4e0",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 160,
+        "y": 840,
+        "wires": [
+            [
+                "e098a4c552dd8df9"
+            ]
+        ]
+    },
+    {
+        "id": "e098a4c552dd8df9",
+        "type": "function",
+        "z": "06caaff6108ce5c3",
+        "name": "function 14",
+        "func": "let temp = Number(msg.payload);\n\nlet minTemp = flow.get(\"minTemp\");\nlet maxTemp = flow.get(\"maxTemp\");\n\nif (minTemp === undefined || temp < minTemp) {\n    minTemp = temp;\n}\nif (maxTemp === undefined || temp > maxTemp) {\n    maxTemp = temp;\n}\n\nflow.set(\"minTemp\", minTemp);\nflow.set(\"maxTemp\", maxTemp);\n\n// Lấy thời gian hiện tại\nlet now = new Date();\n\nmsg.payload = {\n    current: temp,\n    min: minTemp,\n    max: maxTemp,\n    time: now.toLocaleString()   // dạng dễ đọc\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 410,
+        "y": 840,
+        "wires": [
+            [
+                "b2d18909fddaa620"
+            ]
+        ]
+    },
+    {
+        "id": "dfef8d025344f113",
+        "type": "ui_text",
+        "z": "06caaff6108ce5c3",
+        "group": "a56f8967af78bfb3",
+        "order": 2,
+        "width": 18,
+        "height": 1,
+        "name": "Nhiệt độ",
+        "label": "",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 820,
+        "y": 840,
+        "wires": []
+    },
+    {
+        "id": "b2d18909fddaa620",
+        "type": "function",
+        "z": "06caaff6108ce5c3",
+        "name": "function 15",
+        "func": "msg.payload = `Recent min: ${msg.payload.min} °C | Recent max: ${msg.payload.max} °C`;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 630,
+        "y": 840,
+        "wires": [
+            [
+                "dfef8d025344f113"
+            ]
+        ]
+    },
+    {
+        "id": "92f64470e763a40c",
+        "type": "mqtt in",
+        "z": "06caaff6108ce5c3",
+        "name": "",
+        "topic": "from-esp32/humi",
+        "qos": "1",
+        "datatype": "auto-detect",
+        "broker": "341d2395f4d0f4e0",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 160,
+        "y": 920,
+        "wires": [
+            [
+                "4048358060beb062"
+            ]
+        ]
+    },
+    {
+        "id": "4048358060beb062",
+        "type": "function",
+        "z": "06caaff6108ce5c3",
+        "name": "function 16",
+        "func": "\n\nlet humi = Number(msg.payload);\n\nlet minHumi = flow.get(\"minHumi\");\nlet maxHumi = flow.get(\"maxHumi\");\n\nif (minHumi === undefined || humi < minHumi) {\n    minHumi = humi;\n}\nif (maxHumi === undefined || humi > maxHumi) {\n    maxHumi = humi;\n}\n\nflow.set(\"minHumi\", minHumi);\nflow.set(\"maxHumi\", maxHumi);\n\nlet now = new Date();\n\nmsg.payload = {\n    current: humi,\n    min: minHumi,\n    max: maxHumi,\n    time: now.toLocaleString()\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 390,
+        "y": 920,
+        "wires": [
+            [
+                "888736a41ab70669"
+            ]
+        ]
+    },
+    {
+        "id": "3e46dd7751ca8617",
+        "type": "ui_text",
+        "z": "06caaff6108ce5c3",
+        "group": "a56f8967af78bfb3",
+        "order": 9,
+        "width": 18,
+        "height": 1,
+        "name": "Độ ẩm",
+        "label": "",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 850,
+        "y": 920,
+        "wires": []
+    },
+    {
+        "id": "888736a41ab70669",
+        "type": "function",
+        "z": "06caaff6108ce5c3",
+        "name": "function 17",
+        "func": "msg.payload = `Recent min: ${msg.payload.min} % | Recent max: ${msg.payload.max} %`;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 630,
+        "y": 920,
+        "wires": [
+            [
+                "3e46dd7751ca8617"
+            ]
+        ]
+    },
+    {
+        "id": "5a6a2e7b2cac031b",
+        "type": "switch",
+        "z": "06caaff6108ce5c3",
+        "name": "",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "true"
+            },
+            {
+                "t": "false"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 590,
+        "y": 280,
+        "wires": [
+            [
+                "16895c3c060c4e5d"
+            ],
+            [
+                "05c9b9c4b6e74778"
+            ]
+        ]
+    },
+    {
+        "id": "16895c3c060c4e5d",
+        "type": "ui_toast",
+        "z": "06caaff6108ce5c3",
+        "position": "top right",
+        "displayTime": "5",
+        "highlight": "",
+        "sendall": true,
+        "outputs": 0,
+        "ok": "OK",
+        "cancel": "",
+        "raw": true,
+        "className": "",
+        "topic": "🌡Nhiệt độ đã chạm ngưỡng cảnh báo🆘",
+        "name": "cảnh báo nhiệt độ",
+        "x": 790,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "84594b128979ca9c",
+        "type": "function",
+        "z": "06caaff6108ce5c3",
+        "name": "function 19",
+        "func": "if (msg.topic === \"from-esp32/temp\") {\n    context.set(\"temp\", Number(msg.payload));\n}\n\nif (msg.topic === \"from-esp32/humi\") {\n    context.set(\"humi\", Number(msg.payload));\n}\n\nlet temp = context.get(\"temp\");\nlet humi = context.get(\"humi\");\n\n// chưa đủ dữ liệu thì không làm gì\nif (temp == null || humi == null) {\n    return null;\n}\n\n// trạng thái riêng\nlet tempAlert = temp > 30;   // true = cảnh báo nhiệt độ\nlet humiAlert = humi > 90;   // true = cảnh báo độ ẩm\n\n// trạng thái trước\nlet lastTempAlert = context.get(\"lastTempAlert\");\nlet lastHumiAlert = context.get(\"lastHumiAlert\");\n\n// ===== xử lý nhiệt độ =====\nif (lastTempAlert === undefined) {\n    context.set(\"lastTempAlert\", tempAlert);\n} else if (tempAlert !== lastTempAlert) {\n    context.set(\"lastTempAlert\", tempAlert);\n\n    if (tempAlert === true) {\n        msg.payload = true; // cảnh báo nhiệt độ\n        return msg;\n    }\n}\n\n// ===== xử lý độ ẩm =====\nif (lastHumiAlert === undefined) {\n    context.set(\"lastHumiAlert\", humiAlert);\n} else if (humiAlert !== lastHumiAlert) {\n    context.set(\"lastHumiAlert\", humiAlert);\n\n    if (humiAlert === true) {\n        msg.payload = false; // cảnh báo độ ẩm\n        return msg;\n    }\n}\n\n// bình thường → không gửi\nreturn null;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 370,
+        "y": 280,
+        "wires": [
+            [
+                "5a6a2e7b2cac031b"
+            ]
+        ]
+    },
+    {
+        "id": "27f8364c0e981be9",
+        "type": "file",
+        "z": "06caaff6108ce5c3",
+        "name": "",
+        "filename": "D:\\folder_total\\do_an_TN\\log.txt",
+        "filenameType": "str",
+        "appendNewline": false,
+        "createDir": true,
+        "overwriteFile": "false",
+        "encoding": "none",
+        "x": 510,
+        "y": 620,
+        "wires": [
+            [
+                "3e6ac5aa3d19b99d"
+            ]
+        ]
+    },
+    {
+        "id": "0d51cfa77ce381ba",
+        "type": "function",
+        "z": "06caaff6108ce5c3",
+        "name": "function 20",
+        "func": "if (msg.topic === \"from-esp32/temp\") {\n    context.set(\"temp\", Number(msg.payload));\n}\n\nif (msg.topic === \"from-esp32/humi\") {\n    context.set(\"humi\", Number(msg.payload));\n}\n\nlet temp = context.get(\"temp\");\nlet humi = context.get(\"humi\");\n\nif (temp == null || humi == null) {\n    return null;\n}\n\n// kiểm tra thời gian lần ghi trước\nlet lastLogTime = context.get(\"lastLogTime\") || 0;\nlet now = Date.now();\n\n// nếu chưa đủ 30 giây → không ghi\nif (now - lastLogTime < 30000) {\n    return null;\n}\n\n// cập nhật thời gian ghi\ncontext.set(\"lastLogTime\", now);\n\nlet status = (temp > 30 || humi > 90) ? \"Canh bao\" : \"Binh thuong\";\n\nlet d = new Date();\nlet time =\n    d.getFullYear() + \"-\" +\n    String(d.getMonth() + 1).padStart(2, '0') + \"-\" +\n    String(d.getDate()).padStart(2, '0') + \" \" +\n    String(d.getHours()).padStart(2, '0') + \":\" +\n    String(d.getMinutes()).padStart(2, '0') + \":\" +\n    String(d.getSeconds()).padStart(2, '0');\n\nmsg.payload = `${time} | ${temp}°C | ${humi}% | ${status}\\r\\n`;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 230,
+        "y": 620,
+        "wires": [
+            [
+                "27f8364c0e981be9"
+            ]
+        ]
+    },
+    {
+        "id": "a3c979635ccbda6f",
+        "type": "ui_template",
+        "z": "06caaff6108ce5c3",
+        "group": "734b5b45ad3ff782",
+        "name": "Xuất file",
+        "order": 7,
+        "width": 0,
+        "height": 0,
+        "format": "<a href=\"/log.txt\" target=\"_blank\" download\n    style=\"display:inline-block;padding:10px 16px;background:#1976d2;color:white;text-decoration:none;border-radius:4px;\">\n    Xuất file log\n</a>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 540,
+        "y": 1060,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "3e6ac5aa3d19b99d",
+        "type": "debug",
+        "z": "06caaff6108ce5c3",
+        "name": "debug 2",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 760,
+        "y": 620,
+        "wires": []
+    },
+    {
+        "id": "05c9b9c4b6e74778",
+        "type": "ui_toast",
+        "z": "06caaff6108ce5c3",
+        "position": "top right",
+        "displayTime": "5",
+        "highlight": "",
+        "sendall": true,
+        "outputs": 0,
+        "ok": "OK",
+        "cancel": "",
+        "raw": true,
+        "className": "",
+        "topic": "💧Độ ẩm đã chạm ngưỡng cảnh báo🆘",
+        "name": "cảnh báo độ ẩm",
+        "x": 800,
+        "y": 320,
+        "wires": []
+    },
+    {
+        "id": "a84e9d8a482dcc60",
+        "type": "ui_ui_control",
+        "z": "8ccaa624f25ab605",
+        "name": "",
+        "events": "connect",
+        "x": 100,
+        "y": 200,
+        "wires": [
+            [
+                "9db822966629b302"
+            ]
+        ]
+    },
+    {
+        "id": "9db822966629b302",
+        "type": "function",
+        "z": "8ccaa624f25ab605",
+        "name": "function 31",
+        "func": "let username = msg.payload.Username;\nlet password = msg.payload.Password;\n\n\n\nif(msg.payload == \"connect\"){\n    msg.payload = null;\n    return msg;\n}\n\nif (username == \"admin\" && password == \"123456\") {\n    msg.payload = true;\n}else{ \n    msg.payload = false;\n}\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 270,
+        "y": 100,
+        "wires": [
+            [
+                "9f0b7c2e8ff4f7f7",
+                "9521730c440d5aa6"
+            ]
+        ]
+    },
+    {
+        "id": "9f0b7c2e8ff4f7f7",
+        "type": "switch",
+        "z": "8ccaa624f25ab605",
+        "name": "",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "true"
+            },
+            {
+                "t": "null"
+            },
+            {
+                "t": "false"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 3,
+        "x": 470,
+        "y": 100,
+        "wires": [
+            [
+                "6df631f57fd02d28"
+            ],
+            [
+                "7563e8494a9523e6"
+            ],
+            [
+                "487ad281cf955bd6"
+            ]
+        ]
+    },
+    {
+        "id": "6df631f57fd02d28",
+        "type": "change",
+        "z": "8ccaa624f25ab605",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "{\"tabs\":{\"show\":[\"Giám sát môi trường phòng máy\",\"Router_R9-192.168.80.123\",\"CORE1_192.168.12.2\",\"CORE2_192.168.13.2\",\"Server_Management\"],\"hide\":\"Form login\"},\"tab\":\"Giám sát môi trường phòng máy\"}",
+                "tot": "json"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 680,
+        "y": 40,
+        "wires": [
+            [
+                "fbc371d22497bb05"
+            ]
+        ]
+    },
+    {
+        "id": "487ad281cf955bd6",
+        "type": "change",
+        "z": "8ccaa624f25ab605",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "{\"tabs\":{\"hide\":[\"Giám sát môi trường phòng máy\",\"Router_R9-192.168.80.123\",\"CORE1_192.168.12.2\",\"CORE2_192.168.13.2\",\"Server_Management\"],\"show\":\"Form login\"},\"tab\":\"Form login\"}",
+                "tot": "json"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 680,
+        "y": 180,
+        "wires": [
+            [
+                "fbc371d22497bb05",
+                "dcdf36ebc81b8144"
+            ]
+        ]
+    },
+    {
+        "id": "f398aeee4b4c0b5c",
+        "type": "ui_form",
+        "z": "8ccaa624f25ab605",
+        "name": "",
+        "label": "",
+        "group": "55d0513ac264b7b0",
+        "order": 1,
+        "width": 10,
+        "height": "6",
+        "options": [
+            {
+                "label": "Username",
+                "value": "Username",
+                "type": "text",
+                "required": true,
+                "rows": null
+            },
+            {
+                "label": "Password",
+                "value": "Password",
+                "type": "password",
+                "required": true,
+                "rows": null
+            }
+        ],
+        "formValue": {
+            "Username": "",
+            "Password": ""
+        },
+        "payload": "",
+        "submit": "Đăng nhập",
+        "cancel": "",
+        "topic": "topic",
+        "topicType": "msg",
+        "splitLayout": "",
+        "className": "",
+        "x": 90,
+        "y": 100,
+        "wires": [
+            [
+                "9db822966629b302"
+            ]
+        ]
+    },
+    {
+        "id": "9521730c440d5aa6",
+        "type": "debug",
+        "z": "8ccaa624f25ab605",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 480,
+        "y": 300,
+        "wires": []
+    },
+    {
+        "id": "fbc371d22497bb05",
+        "type": "ui_ui_control",
+        "z": "8ccaa624f25ab605",
+        "name": "",
+        "events": "all",
+        "x": 900,
+        "y": 100,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "7563e8494a9523e6",
+        "type": "change",
+        "z": "8ccaa624f25ab605",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "{\"tabs\":{\"hide\":[\"Giám sát môi trường phòng máy\",\"Router_R9-192.168.80.123\",\"CORE1_192.168.12.2\",\"CORE2_192.168.13.2\",\"Server_Management\"],\"show\":\"Form login\"},\"tab\":\"Form login\"}",
+                "tot": "json"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 680,
+        "y": 100,
+        "wires": [
+            [
+                "fbc371d22497bb05"
+            ]
+        ]
+    },
+    {
+        "id": "dcdf36ebc81b8144",
+        "type": "ui_toast",
+        "z": "8ccaa624f25ab605",
+        "position": "top right",
+        "displayTime": "5",
+        "highlight": "",
+        "sendall": true,
+        "outputs": 0,
+        "ok": "OK",
+        "cancel": "",
+        "raw": true,
+        "className": "",
+        "topic": "Thông tin tài khoản hoặc mật khẩu không chính xác❌",
+        "name": "",
+        "x": 910,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "968c5924236ed338",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6",
+            "@flowfuse/node-red-dashboard": "1.30.2",
+            "node-red-node-ui-table": "0.4.5",
+            "node-red-contrib-ui-led": "0.4.11"
+        }
+    }
+]
