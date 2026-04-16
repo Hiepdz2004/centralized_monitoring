@@ -43,8 +43,8 @@ const char *topic_temp = "from-esp32/temp";
 const char *topic_humi = "from-esp32/humi";
 const char *topic_status = "from-esp32/status";
 
-const char *BOT_TOKEN = "8259989700:AAFquhJblRa4x1QfKYi8D46sQgIqcojPlEw";
-const char *CHAT_ID = "-1003731679070";
+const char *BOT_TOKEN = [Your bot token];
+const char *CHAT_ID = [Your chat id];
 
 DHT dht(DHTPIN, DHTTYPE);
 
